@@ -2,6 +2,7 @@ package ru.timoshenko.aleksey.cinerate.model;
 
 import jakarta.validation.constraints.*;
 import lombok.Data;
+import ru.timoshenko.aleksey.cinerate.validation.MinDate;
 
 import java.time.LocalDate;
 
